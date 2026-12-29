@@ -1,0 +1,37 @@
+Name,Description,Type,Unit or levels,Missing %,Role
+ApplicationDate,Simulated filing date,date,date,0.0,excluded
+Age,Applicant age,numeric,years,0.0,excluded
+AnnualIncome,Annual earnings,numeric,CU/year,0.0,feature
+CreditScore,Credit rating,numeric,points,0.0,feature
+EmploymentStatus,Work arrangement,category,"Employed, Self-Employed, Unemployed",0.0,feature
+EducationLevel,Highest qualification,ordinal,"Master, Associate, Bachelor, High School, Doctorate",0.0,excluded
+Experience,Work experience,numeric,years,0.0,feature
+LoanAmount,Requested principal,numeric,CU,0.0,feature
+LoanDuration,Loan term,numeric,months,0.0,feature
+MaritalStatus,Family status,category,"Married, Single, Divorced, Widowed",0.0,excluded
+NumberOfDependents,Dependents supported,numeric,count,0.0,excluded
+HomeOwnershipStatus,Housing tenure,category,"Own, Mortgage, Rent, Other",0.0,feature
+MonthlyDebtPayments,Existing debt service,numeric,CU/month,0.0,feature
+CreditCardUtilizationRate,Card limit used,numeric,ratio,0.0,feature
+NumberOfOpenCreditLines,Active credit lines,numeric,count,0.0,feature
+NumberOfCreditInquiries,Credit checks,numeric,count,0.0,feature
+DebtToIncomeRatio,Existing debt burden,numeric,ratio,0.0,feature
+BankruptcyHistory,Prior bankruptcy,binary,0/1,0.0,feature
+LoanPurpose,Reason for borrowing,category,"Home, Debt Consolidation, Education, Other, Auto",0.0,feature
+PreviousLoanDefaults,Earlier default,binary,0/1,0.0,feature
+PaymentHistory,Repayment record,numeric,score,0.0,feature
+LengthOfCreditHistory,Credit record length,numeric,years,0.0,feature
+SavingsAccountBalance,Savings deposits,numeric,CU,0.0,feature
+CheckingAccountBalance,Current account funds,numeric,CU,0.0,feature
+TotalAssets,Asset value,numeric,CU,0.0,feature
+TotalLiabilities,Outstanding obligations,numeric,CU,0.0,feature
+MonthlyIncome,Monthly earnings,numeric,CU/month,0.0,feature
+UtilityBillsPaymentHistory,Utility payment record,numeric,ratio,0.0,feature
+JobTenure,Time in current job,numeric,years,0.0,feature
+NetWorth,Assets less liabilities,numeric,CU,0.0,feature
+BaseInterestRate,Starting rate,numeric,rate,0.0,excluded
+InterestRate,Loan pricing,numeric,rate,0.0,excluded
+MonthlyLoanPayment,Instalment amount,numeric,CU/month,0.0,excluded
+TotalDebtToIncomeRatio,Combined debt burden,numeric,ratio,0.0,excluded
+LoanApproved,Approval decision,binary,0/1,0.0,target
+RiskScore,Decision-adjusted risk,numeric,points,0.0,leakage
