@@ -21,3 +21,6 @@ Loan.csv is included. To replace it, extract the original CSV from the Kaggle ar
 
 The archived proposal predates the expanded modelling criteria. The final experiment compares both full and ANOVA-selected paths. Use results only for synthetic classification.
 
+
+## Report figures 3–6
+The notebook regenerates correlation.png (training rows only), comparison.png (mean CV AP and sample SD), confusion.png (fixed holdout predictions) and coefficients.png (signed logistic weights). See report pages 12–13.
