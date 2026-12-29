@@ -1,9 +1,6 @@
 # SoloFinance | FEE308
 Data Mining Final Project – Loan Approval Prediction
 
-Yasemin Özkan (24040102010) · Individual classification project, Fall 2026  
-https://github.com/yasemin232/SoloFinance-FEE308
-
 Can pre-decision financial history identify simulated approvals?
 The primary metric is average precision. See the report for interpretation.
 
