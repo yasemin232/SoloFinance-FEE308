@@ -1,8 +1,6 @@
 # SoloFinance | FEE308
 Data Mining Final Project – Loan Approval Prediction
 
-[Watch the presentation on YouTube](https://youtu.be/TGgeuAxxu4I)
-
 Yasemin Özkan (24040102010) · Individual classification project, Fall 2026  
 https://github.com/yasemin232/SoloFinance-FEE308
 
